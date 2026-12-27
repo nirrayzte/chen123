@@ -1070,6 +1070,15 @@
       "name": "小猫咪资源"
     }
   },
+
+"1110": {
+      "api": "https://raw.githubusercontent.com/lwyWei/hgsrc/main/hgsrc-ys30.js",
+      "name": "hung1"
+    }
+  },
+
+
+  
   "custom_category": [
     { "name": "热门", "type": "movie", "query": "热门" },
     { "name": "最新", "type": "movie", "query": "最新" },
